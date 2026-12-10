@@ -12,5 +12,7 @@ setup(
     author='Linda Geerligs, Umut Güçlü',
     description='Detecting neural state transitions underlying event segmentation',
     long_description=long_description,
-    long_description_content_type="text/markdown"
+    long_description_content_type="text/markdown",
+    python_requires=">=3.8",
+    install_requires=["numpy", "scipy", "matplotlib", "tqdm"],
 )
